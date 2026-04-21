@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oppty EdTech Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <h1>Oppty EdTech Portal</h1>
+    </header>
+
+    <section class="container">
+
+
+        <div class="sidebar">
+
+            <h3>Find Course</h3>
+
+            <input type="text" id="searchInput" placeholder="Search course">
+
+            <select id="deptFilter">
+                <option value="all">All Departments</option>
+                <option value="Science">Science</option>
+                <option value="Engineering">Engineering</option>
+                <option value="Computer">Computer</option>
+            </select>
+
+            <div class="sort">
+                <button onclick="sortSeats('low')">Seats ↑</button>
+                <button onclick="sortSeats('high')">Seats ↓</button>
+            </div>
+
+            <div class="toggle">
+                <input type="checkbox" id="availableOnly">
+                <label for="availableOnly">Available only</label>
+            </div>
+
+            <hr>
+
+            <h3>Add Course</h3>
+
+            <input type="text" id="title" placeholder="Course title">
+            <input type="text" id="faculty" placeholder="Faculty name">
+
+            <select id="dept">
+                <option>Science</option>
+                <option>Engineering</option>
+                <option>Computer</option>
+            </select>
+
+            <input type="number" id="seats" placeholder="Seats">
+
+            <button onclick="addCourse()">Create</button>
+
+        </div>
+
+
+        <div class="courses" id="courseList">
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
